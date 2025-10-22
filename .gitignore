@@ -1,0 +1,23 @@
+# Node modules (if any node tools are used)
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+
+# Sensitive files
+.env
+env.local
